@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm PrathikVTikare</h1>
+<h1 align="center">Hi 👋, I'm Prathik V Tikare</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
 - 🔭 I’m currently working on **face recoginition app**
